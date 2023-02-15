@@ -13,3 +13,6 @@ Notes:
 Things to do:
 1. On successful payment, build the complete page UI and the user handling and use the local storage or if we can use the data from Stripe's response.
 2. Build the user handling flow for unsuccessful payments and handle it on the UI.
+
+
+Additional notes and URLS:
