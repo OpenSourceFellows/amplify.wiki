@@ -1,6 +1,7 @@
 * [Home](home)
 * [App Logic](App-Logic)
 * [App Structure](App-Structure)
+* [Local Environment Setup](Local-Setup)
 * [User Background](User-Background)
 * Features
   * [Browse Causes](Browse-Causes)
