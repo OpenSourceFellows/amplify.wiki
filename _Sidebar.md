@@ -4,8 +4,8 @@
 * [User Background](User-Background)
 * Features
   * [Browse Cause](Browse-Cause)
-  * [Browse Reps](Browse-Reps)
-  * [Choose Rep](Choose-Rep)
+  * [Browse Representatives](Browse-Representatives)
+  * [Choose Representatives](Choose-Representatives)
   * [Authenticate](Authenticate)
   * [Review Letter](Review-Letter)
   * [Validate Address](Validate-Address)
