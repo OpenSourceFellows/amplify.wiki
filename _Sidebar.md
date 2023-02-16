@@ -9,7 +9,7 @@
   * [Review Letter](Review-Letter)
   * [Validate Address](Validate-Address)
   * [Select Donation](Select-Donation)
-  * [Pay and Send](Pay-and-Send)
+  * [Finalize Checkout and Send Letter](Finalize-Checkout-and-Send-Letter)
   * [Action Complete](Action-Complete)
 * [Data Structures](Data-Structures)
 * [API Quick Reference](Amplify-API-Reference)
