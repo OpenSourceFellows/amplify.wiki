@@ -1,7 +1,7 @@
 * [Home](home)
 * [App Logic](App-Logic)
 * [App Structure](App-Structure)
-* [Background](Background)
+* [User Background](User-Background)
 * [Data Structures](Data-Structures)
 * [API Quick Reference](Amplify-API-Reference)
 * [Single Campaign Mode (Beta)](Single-Campaign-Mode)
