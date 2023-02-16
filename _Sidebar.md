@@ -3,7 +3,7 @@
 * [App Structure](App-Structure)
 * [User Background](User-Background)
 * Features
-  * [Browse Cause](Browse-Cause)
+  * [Browse Causes](Browse-Causes)
   * [Browse Representatives](Browse-Representatives)
   * [Choose Representative](Choose-Representative)
   * [Review Letter](Review-Letter)
