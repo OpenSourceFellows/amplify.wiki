@@ -6,7 +6,6 @@
   * [Browse Cause](Browse-Cause)
   * [Browse Representatives](Browse-Representatives)
   * [Choose Representative](Choose-Representative)
-  * [Authenticate](Authenticate)
   * [Review Letter](Review-Letter)
   * [Validate Address](Validate-Address)
   * [Select Donation](Select-Donation)
