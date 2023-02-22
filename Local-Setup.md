@@ -14,7 +14,9 @@ Using Homebrew, install
 
 Start Postgres14: 
 
-```$ brew services restart postgresql@14```
+```shell
+brew services restart postgresql@14
+```
 
 clone repo
 
