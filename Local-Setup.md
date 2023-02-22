@@ -15,7 +15,7 @@ Using Homebrew, install
 Start Postgres14: 
 
 ```shell
-$ brew services restart postgresql@14
+brew services restart postgresql@14
 ```
 
 clone repo
@@ -25,9 +25,9 @@ navigate into the repo's directory
 copy .env.example into new .env file
 
 ```shell 
-run $ npm install
+npm install
 ```
 
 ```shell
-run $ npm run db:create
+npm run db:create
 ```
