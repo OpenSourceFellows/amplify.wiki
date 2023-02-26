@@ -2,6 +2,7 @@
 * [App Logic](App-Logic)
 * [App Structure](App-Structure)
 * [Local Environment Setup](Local-Setup)
+* [Interacting with the development database](Interacting-with-Postgres)
 * [User Background](User-Background)
 * Features
   * [Browse Causes](Browse-Causes)
