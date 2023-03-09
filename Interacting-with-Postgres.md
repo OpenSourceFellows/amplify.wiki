@@ -16,3 +16,6 @@ The password should also be `postgres`.
 \c pe_dev
 ```
 You should be able to run queries as you would in any other db console. Make sure you add `;` at the end of every query!
+
+## Alternative Methods
+You may prefer to use a database interface with a nice GUI. There are a number of good ones, but a good free choice is [Beekeeper Studio](https://www.beekeeperstudio.io/). The setup will be basically the same.
