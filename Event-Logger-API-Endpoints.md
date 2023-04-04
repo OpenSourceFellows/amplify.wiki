@@ -11,17 +11,19 @@ The front-end logging (created using vue-logger-plugin) is currently attached to
 ### POST
 
 #### Syntax
-/api/event_logger/log
+`/api/event_logger/log`
 
 #### Request
 The body of this request is a JSON object that provides log message information, including “severity” and “data.”
 
 Example request.body:
 
-`{`
-`severity: “error”,`
-`data: "An error occured at /lob/checkout/createLetter: Request failed with status code 500, AxiosError, ERR_BAD_RESPONSE”`
-`} `
+```JavaScript
+{
+severity: “error”,
+data: "An error occured at /lob/checkout/createLetter: Request failed with status code 500, AxiosError, ERR_BAD_RESPONSE”
+}
+```
 
 #### Response
 If successful, we will receive a response status of 200. We will also see the log message added in JSON format to the error.log file in the root of the project. If in development, the log message will be printed to the console.
@@ -31,17 +33,19 @@ If successful, we will receive a response status of 200. We will also see the lo
 ### POST
 
 #### Syntax
-/api/event_logger/log
+`/api/event_logger/log`
 
 #### Request
 The body of this request is a JSON object that provides log message information, including “severity” and “data.”
 
 Example request.body:
 
-`{`
-`severity: “error”,`
-`data: "An error occured at /lob/checkout/createLetter: Request failed with status code 500, AxiosError, ERR_BAD_RESPONSE”`
-`} `
+```JavaScript
+{
+severity: “error”,
+data: "An error occured at /lob/checkout/createLetter: Request failed with status code 500, AxiosError, ERR_BAD_RESPONSE”
+}
+```
 
 #### Response
 If successful, the log message will be added to the error_logs table in the Postgres database. To connect to the Postgres database, follow these instructions: https://github.com/ProgramEquity/amplify/wiki/Interacting-with-Postgres. 
