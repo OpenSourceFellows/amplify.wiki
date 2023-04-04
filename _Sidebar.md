@@ -25,6 +25,7 @@
   * [Campaigns API](Campaigns-API-Endpoints)
   * [Letter Versions API](Letter_Versions-API-Endpoints)
   * [Representatives API](Representatives-API-Endpoints)
+  * [Event Logger API](Event-Logger-API-Endpoints)
 * Lob Mailing API integration
   * [Create Letter API](Create-Letter-endpoint)
   * [Templates API](Retrieving-a-letter-template)
