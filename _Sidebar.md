@@ -1,6 +1,7 @@
 * [Home](home)
 * [App Logic](App-Logic)
 * [App Structure](App-Structure)
+* [Getting Started](Getting-Started)
 * [Local Environment Setup](Local-Setup)
 * [Interacting with the Development Database](Interacting-with-Postgres)
 * [User Background](User-Background)
