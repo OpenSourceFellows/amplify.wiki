@@ -32,6 +32,7 @@
   * [Templates API](Retrieving-a-letter-template)
   * [addressVerification API](Validating-a-mailing-address)
 * Auth0 API Integration
+  * [Setting up Axios](Setting-up-Axios)
 * Stripe API integration
   * [Setting up Apple Pay](Setting-up-Apple-Pay)
   * [Testing the Stripe API](Stripe-API-Endpoint)
