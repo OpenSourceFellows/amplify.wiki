@@ -14,3 +14,7 @@ This procedure tests that the Payment Request button is properly hooked into the
 ### Frontend
 
 Use this publishable key: `pk_test_51IravfFqipIA40A3SI50i113zqo0M0Smy1hNa59eEYl15AbdCBhHQC4qd1lhxkgAYXyoFGkeZGDg4vYB8P76N7GW00bI6nvygJ`
+
+
+### Test documentation
+This test code is designed to test a route in an API by making a GET request to the endpoint and checking if the response is what is expected. However, the actual test case is skipped with the test.skip function, so it will not run until the skip is removed.
