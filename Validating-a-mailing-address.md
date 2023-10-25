@@ -1,5 +1,18 @@
 Validate an address to ensure that mailings will arrive. Amplify does not store this information; this API integrates with the Lob [US Verification API](https://docs.lob.com/#operation/us_verification).
 
+## Code Description
+The lob.js code is a route handler function for the `/createLetter` endpoint in a Node.js application that uses the Express.js framework. This endpoint is used to create a new letter using the Lob API and Stripe API.
+
+The function first extracts the relevant properties from the request body, including the `description`, `to`, `from`, `template_id`, and `sessionId`.
+
+It then initializes the Lob and Stripe APIs and retrieves the Stripe checkout session using the `stripe.checkout.sessions.retrieve` method. The function verifies that the payment has succeeded using the `stripe.paymentIntents.retrieve` method. If the payment has not succeeded, the function returns a 500 status code with an error message.
+
+If the `from` parameter contains the string "test_", the function returns a fake delivery date for testing purposes.
+
+Otherwise, the function creates a new letter using the Lob API by calling the `lob.letters.create` method with the `description`, `to`, `from`, `template_id`, and `color` properties. It then returns a 200 status code with the expected delivery date of the letter.
+
+If an error occurs during the execution of the function, it catches the error, logs it to the console, issues a refund using the Stripe API, and returns a 500 status code with an error message.
+
 ## Verify a mailing address
 
 Evaluates a single `address` object to determine if it is a valid, deliverable, residential address within the United States.
