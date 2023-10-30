@@ -58,11 +58,13 @@ Accessing a letter template used in a campaign.
 
 [Full API Reference](Representatives-API-Endpoints)
 
-Endpoints to retrieve public information about government representatives via the Google Civic API.
+Endpoints to retrieve public information about government representatives via the Cicero API.
+
+:warning: The previous syntax (`GET /api/representatives/:zipCode`) relates to the Google Civic API, which is no longer being used. The Cicero API is now used for legislative district matching.
 
 | Query | Result |
 |---|---|
-| `GET /api/representatives/:zipCode` | Returns list of Representatives based on `zipCode` path parameter. |
+| `GET /api/official?search_postal={{postal_code}}&search_country={{2_character_country_code}}&key={{api_key}}` | Returns list of JSON objects with Representative information for the provided country and Zip code query parameters. |
 
 ### Volunteers
 
