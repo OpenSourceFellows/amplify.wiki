@@ -1,6 +1,6 @@
 ### Action Complete
 
-![9](https://user-images.githubusercontent.com/9143339/175101430-bdfeb630-6f39-4bf1-a510-042552b41dad.png)
+![9](https://github.com/ProgramEquity/amplify/assets/109990289/fedfc31e-bafc-418e-953d-84face40a09d)
 
 - User arrives at to action complete page
 - User is given "Congratulations!" message that confirms their letter is being delivered
