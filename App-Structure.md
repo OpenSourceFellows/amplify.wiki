@@ -1,2 +1,2 @@
 # CRUD
-<img width="756" alt="Screen Shot 2021-10-05 at 2 33 20 PM" src="https://user-images.githubusercontent.com/66452376/136098539-fbf9c94f-ab0c-4cc4-91d0-8a590a43136e.png">
+<img width="756" alt="Screenshot_App_Structure" src="https://github.com/ProgramEquity/amplify/assets/109990289/cd971709-c322-43c0-a57e-bbf93d0d2f21">
