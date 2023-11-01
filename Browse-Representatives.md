@@ -1,6 +1,6 @@
 ### Browse Representatives
 
-![3](https://user-images.githubusercontent.com/9143339/174918609-e2a6ee15-9362-43bd-9327-7c55575d7215.png)
+![3](https://github.com/ProgramEquity/amplify/assets/109990289/f12f18a8-677b-4611-8995-6e4627d4a7f1)
 
 This feature has the user enter their zipcode and select the government scale they wish to work within, and returns a list of representatives for their causes, as well as (in the future) showing other reps running for the same cause. 
 
