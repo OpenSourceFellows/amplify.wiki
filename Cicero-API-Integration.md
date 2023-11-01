@@ -14,3 +14,8 @@ The second test is similar to the first, but it uses the full zip code instead o
 The third test checks that the API returns a 400 status code and an error message in the response when an invalid zip code is provided. The test sets an invalid zip code and expects the API to return an error message that includes the invalid zip code.
 
 The fourth test is commented out, but it would check that the API returns a 500 status code and an error message in the response when the Cicero API is down or not responding to requests from the application server.
+
+## Dependencies
+The 'representatives.js' function requires various JavaScript libraries to perform as designed. You can install these dependencies by using package managers such as NPM or Yarn. 
+
+To access the Cicero API, you will need an API Key, from Cicero, which is required in the HTTP request headers. The API Key can be found in the "dotenv" package.
