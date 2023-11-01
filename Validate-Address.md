@@ -1,6 +1,6 @@
 ### Validate Address 
 
-![8](https://user-images.githubusercontent.com/9143339/175100577-e95720ba-553e-42da-a8fa-9d6ca8916ee1.png)
+![8](https://github.com/ProgramEquity/amplify/assets/109990289/e297e648-3a2a-495f-9572-c86520716219)
 
 - User enters address, which is then validated, so that their advocacy holds weight
 - User can sign up to hear updates about this cause further via text 
