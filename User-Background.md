@@ -5,7 +5,7 @@
 **Advocacy Groups**: Groups looking to make it easy for their requests for change to be understood, looking at data of how users are interacting with issues.
 
 # Constituent User Story
-![unnamed](https://user-images.githubusercontent.com/66452376/142285757-39f3570d-f52a-43e0-809a-32dcfa9412c5.jpg)
+![User_Story](https://github.com/ProgramEquity/amplify/assets/109990289/0f74c65d-9505-47af-9d9f-68cf9b190f04)
 
 * Stage 1: Constituents are being sent onboarding via advocacy groups - preview and Auth0 authentication
 * Stage 2: Constituent reviews letter, adds validation and sends payment
