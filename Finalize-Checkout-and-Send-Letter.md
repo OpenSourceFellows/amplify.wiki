@@ -1,6 +1,6 @@
 ### Finalize Checkout & Send Letter
 
-![10](https://user-images.githubusercontent.com/9143339/175102530-6c702e70-859f-421c-8ac6-4a38bac0c42c.png)
+![10](https://github.com/ProgramEquity/amplify/assets/109990289/1208f9e0-9afb-4691-80a8-897fa94ce210)
 
 - User enters payment information to complete donation
 - Once user clicks "Pay" button, payment is made and letter is sent
