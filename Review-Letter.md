@@ -1,6 +1,6 @@
 ### Review Letter
 
-![4](https://user-images.githubusercontent.com/9143339/175099798-410eb542-5a93-4fb3-ad0b-283048916348.png)
+![4](https://github.com/ProgramEquity/amplify/assets/109990289/a3cd544a-f903-4c23-b50a-82ad0fe6c3f4)
 
 Allows user to review information and add their own experiences as it relates to topics being discussed 
 
