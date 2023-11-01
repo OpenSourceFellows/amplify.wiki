@@ -1,1 +1,1 @@
-<img width="592" alt="Screen Shot 2021-11-17 at 2 54 25 PM" src="https://user-images.githubusercontent.com/66452376/142288978-02acbe22-aa01-4917-8346-162ef71788ab.png">
+![App_Logic_Screenshot](https://github.com/ProgramEquity/amplify/assets/109990289/35ef2dfc-4d34-433d-aa53-ca60b0ee8ece)
