@@ -1,6 +1,6 @@
 ###  Select Donation
 
-![8](https://user-images.githubusercontent.com/9143339/175102360-c5131527-743b-4630-947f-8088bd8b6a6c.png)
+![8](https://github.com/ProgramEquity/amplify/assets/109990289/de85ff16-efcf-422b-a92e-fc2cb1917698)
 
 - User pays a default of 1.00 (close to a forever stamp) which offsets the use of APIs like Lob, Stripe, and Cicero to mail the letter
 - User can select a donation amount to support their cause further
