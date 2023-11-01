@@ -1,6 +1,6 @@
 ### Action Complete
 
-<img width="1439" alt="Screen Shot 2022-02-08 at 9 35 58 AM" src="https://user-images.githubusercontent.com/9143339/153043711-4442cf9b-000a-4cbc-be8b-cca1561d3c4b.png">
+![Screenshot_Action_Complete](https://github.com/ProgramEquity/amplify/assets/109990289/740cbd68-a896-4440-bd05-87f995737231)
 
 The goal is to implement AuthO authentication to check that the user is logged in before reviewing and sending the letter to their representative.
 
