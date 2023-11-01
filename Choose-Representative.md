@@ -1,7 +1,6 @@
 ### Choose Representative 
 
-![3](https://user-images.githubusercontent.com/9143339/174919318-258ffc8f-3062-4d83-82c3-44393df7342b.png)
-
+![3](https://github.com/ProgramEquity/amplify/assets/109990289/10b14f05-e50b-4c62-a578-2ab173fba8be)
 
 - User input displays local, state and federal representatives
 - Clicking on a representative will give you a preview of the letter
