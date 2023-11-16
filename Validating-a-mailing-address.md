@@ -37,3 +37,14 @@ Sample body:
 * Success: `Status 200`. The address is valid, but there is a `warning`, and a `revisedAddress` object. Example: The address is deliverable, but suite number "300" does not exist.
 * Fail: `Status 400`. The address is invalid. Example: The zip code is only 4 digits.
 * Fail: `Status 400`. The address is not deliverable. Non-residential addresses, PO boxes, and addresses in Puerto Rico are not supported.
+
+#### Tests
+
+The provided code in lob.test.js includes a series of tests for different types of addresses.
+The tests are designed to verify the functionality of an API endpoint that validates addresses. Each test sends a POST request to the endpoint with a specific type of address and checks the response.
+
+* There are tests that check for a 200 status code for various types of valid residential addresses. These include a house, a highrise, a Department of State address, a military address, and a residence with an unnecessary unit. Each test asserts that the response status is 200 and the response body matches the expected object.
+
+* There are also tests that check for a 400 status code for unsupported or invalid addresses. These include a post office box, a residence in Puerto Rico, a commercial building, a commercial highrise, and an undeliverable address. Each test asserts that the response status is 400 and the response body matches the expected object.
+
+* Finally, there's a test for the 'POST /api/lob/createAddress' route. It checks if a 200 status is returned for an address meeting all requirements. The test defines an address object that meets all requirements, makes a POST request to the route with the address, and checks if the response status is 200.
