@@ -20,7 +20,7 @@ From this shell, you can check out or create a branch, or use the commands in `p
 
 This setup will work if don't want to install an editor as well. Just click `open in browser` and you will be directed to an instance of VsCode's web-based IDE, which will work mostly the same, but may be limited in some functionality.
 
-### Local Machine Containerized App
+# Running a Containerized Environment with Docker on your local machine
 You can use a container engine like Docker (which is what Codespaces is doing) to run Amplify on your local machine. This is a good option for long-term or frequent contributors because Codespaces will get rid of your environment after a while and you could lose work in progress. Running in containers will also free you from installing NodeJs or Postgres on your machine since those will be packages in the container image.
 
 ## Prerequesites
@@ -33,6 +33,40 @@ You'll need Docker cli and `docker-compose`. The easiest way to install the cli 
 No matter which you choose, you will most likely have to install `docker-compose` separately.
 
 * [docker-compose installation](https://docs.docker.com/compose/install/)
+
+## Starting Amplify
+Once `docker` and `docker-compose` are installed, you should be able to run the app and postgres by using:
+```
+./script/start.sh
+```
+Before running that command, you may have to make the script executable, depending on your environment.
+- On Ubuntu: `chmod a+x ./script/start.sh ./script/stop.sh`
+
+Once you've run `start.sh` and the containers are finished being built, you should see your terminal prompt change to something like
+```
+/src/amplify #
+```
+
+If you see this, you've successfully entered the container and can navigate the app like it's on your local machine. To exit, type 
+```
+exit
+```
+
+At first start-up, you will have to create a database and run migrations. Postgresql is already running in a separate container, so setting up the database will be as easy as running
+```
+npm run db:create
+```
+
+There is some seed data that will be added to the database to get you up and running. Database data will persist in a volume between container restarts.
+
+Finally, to start the app, try either
+```
+npm run dev
+
+- OR -
+
+npm run dev:backend
+```
 
 
 
