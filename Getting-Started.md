@@ -67,7 +67,7 @@ npm run dev
 
 npm run dev:backend
 ```
-
+When you change code in the repository on your local machine, it will automatically get copied and trigger hot reloading inside the container.
 
 
 
